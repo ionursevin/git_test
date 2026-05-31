@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "backlink-analyzer": {
+      "source": "aaron-he-zhu/seo-geo-claude-skills",
+      "sourceType": "github",
+      "skillPath": "monitor/backlink-analyzer/SKILL.md",
+      "computedHash": "856f848b53af09acaefceab15d90f597e0a99f3f7e944af4426ca68739cfce84"
+    }
+  }
+}
